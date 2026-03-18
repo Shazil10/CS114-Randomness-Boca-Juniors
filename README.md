@@ -1,4 +1,4 @@
-# Modeling Ball-Out-of-Play Intervals in Football Matches
+# Gamma Modeling of Football Waiting Times
 
 **Course:** Probability, Statistics, and the Structure of Randomness  
 **Date:** December 2024  
